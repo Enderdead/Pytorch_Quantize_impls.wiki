@@ -1,9 +1,1 @@
-
-**Welcome to the Pytorch_Quantize_impls wiki!**
-
-
-.. math::
-    frac{1}{2}
-
-
-
+ 
